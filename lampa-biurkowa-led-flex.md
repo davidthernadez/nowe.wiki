@@ -1,0 +1,2 @@
+<blockquote class="twitter-tweet" data-lang="pl"><p lang="pl" dir="ltr">lampa biurkowa led flex <a href="https://t.co/wlkHQB6WPc">https://t.co/wlkHQB6WPc</a> led lampy biurkowe ułatwią tobie życie - lampka na biurko led oczy są ważne przecież</p>&mdash; Lampy Harriser (@lampyharriser) <a href="https://twitter.com/lampyharriser/status/867065822057050112">23 maja 2017</a></blockquote>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
